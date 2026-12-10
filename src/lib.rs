@@ -13,6 +13,9 @@ pub mod shared {
 
     mod errors;
     mod types;
+
+    /// Collision-free record ID generation shared by every module.
+    pub mod ids;
 }
 
 // The scaffold contract entry points below are for local testing only.
